@@ -1,3 +1,4 @@
+%% 1. INITIALIZATION AND DATA LOADING
 rng(12345, 'twister'); 
 
 T = readtable('Bike Sharing Demand.csv'); 
